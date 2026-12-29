@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.so
+*.dylib
+*.out
+.DS_Store
+*.log
+*.tmp
+*.pkl
+*.npy
+*.swp
+.vscode/
+.idea/

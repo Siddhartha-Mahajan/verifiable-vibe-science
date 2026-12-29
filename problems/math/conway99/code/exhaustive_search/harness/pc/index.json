@@ -1,0 +1,59 @@
+{
+ "seed": 243,
+ "instances": [
+  {
+   "file": "pc_twin243_f12.json",
+   "graph": "twin243",
+   "free": 12,
+   "required": true
+  },
+  {
+   "file": "pc_twin243_f24.json",
+   "graph": "twin243",
+   "free": 24,
+   "required": true
+  },
+  {
+   "file": "pc_twin243_f60.json",
+   "graph": "twin243",
+   "free": 60,
+   "required": false
+  },
+  {
+   "file": "pc_gamma3_aut864_f12.json",
+   "graph": "gamma3_aut864",
+   "free": 12,
+   "required": true
+  },
+  {
+   "file": "pc_gamma3_aut864_f24.json",
+   "graph": "gamma3_aut864",
+   "free": 24,
+   "required": true
+  },
+  {
+   "file": "pc_gamma3_aut864_f60.json",
+   "graph": "gamma3_aut864",
+   "free": 60,
+   "required": false
+  },
+  {
+   "file": "pc_gamma4_aut3888_f12.json",
+   "graph": "gamma4_aut3888",
+   "free": 12,
+   "required": true
+  },
+  {
+   "file": "pc_gamma4_aut3888_f24.json",
+   "graph": "gamma4_aut3888",
+   "free": 24,
+   "required": true
+  },
+  {
+   "file": "pc_gamma4_aut3888_f60.json",
+   "graph": "gamma4_aut3888",
+   "free": 60,
+   "required": false
+  }
+ ]
+}
