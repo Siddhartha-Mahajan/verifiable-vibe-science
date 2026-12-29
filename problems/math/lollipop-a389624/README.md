@@ -9,7 +9,7 @@
 
 A **lollipop** is a circle in the plane together with a single outward radial ray starting at one point of the circle. The problem (`OEIS A389624`) asks for the maximum number of planar regions $a(n)$ formed by an arrangement of $n$ lollipops.
 
-In *The Maximum Number of Regions Formed by $n$ Lollipops* (Siddhartha Mahajan & Paras Chopra, [`arXiv:2606.06064`](https://arxiv.org/abs/2606.06064)), we prove that for every integer $n \ge 0$:
+In *The Maximum Number of Regions Formed by $n$ Lollipops* (with Paras Chopra, [`arXiv:2606.06064`](https://arxiv.org/abs/2606.06064)), we prove that for every integer $n \ge 0$:
 
 $$a(n) = 4\binom{n}{2} + S(n) + n + 1 = \left\lfloor \frac{97 n^2}{32} \right\rfloor - n + 1 - \chi(n), \qquad S(n) = \left\lfloor \frac{33 n^2}{32} \right\rfloor - \chi(n),$$
 

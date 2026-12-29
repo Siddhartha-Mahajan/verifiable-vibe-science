@@ -9,7 +9,7 @@
 
 A **constrained long-legged A** consists of an apex $P \in \mathbb{R}^2$, two equal-length positively oriented leg rays $\{P + t u : t \ge 0\}$ and $\{P + t v : t \ge 0\}$ ($\|u\| = \|v\|$, $\det(u, v) > 0$), and the crossbar segment joining $P + s u$ to $P + s v$ ($s > 0$). `OEIS A397182` asks for the maximum number of planar regions formed by $n$ such shapes.
 
-For every natural number $n \ge 0$, the exact maximum (Siddhartha Mahajan & Paras Chopra) is:
+For every natural number $n \ge 0$, the exact maximum (proved with Paras Chopra) is:
 
 $$a(n) = 7\binom{n}{2} + \left\lfloor \frac{n^2}{4} \right\rfloor + 2n + 1 = \left\lfloor \frac{15n^2 - 6n + 4}{4} \right\rfloor.$$
 

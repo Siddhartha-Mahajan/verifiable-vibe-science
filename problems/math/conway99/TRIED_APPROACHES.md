@@ -32,7 +32,7 @@ Summary of every major method tried across December 2026, what worked, what hit 
 
 ### 1. Exact Layer-Extension & Mod-7 Exhaustive Search (`code/exhaustive_search/`, `code/sdp_and_harmonic/structure/`)
 Fixing a root triangle `T = {0,1,2}` and its 36 neighbors `N(T)` gives a 39-vertex closure `L` (a 3-regular balanced graph `S` on 36 vertices; ~`1.4 × 10^11` isomorphism classes overall) and 60 outer vertices `W`.
-- **Native C Sunflower + incremental-$\mathbb{F}_7$ solver (`ext_agy_v3.c`):**
+- **Native C Sunflower + incremental $\mathbb{F}_7$ solver (`ext_agy_v3.c`):**
   - Combines petal-local MRV Sunflower branching, 2nd-hop multi-center Sunflower, incremental $O(n^2)$ $\mathbb{F}_7$ RREF with 21-addition quadratic-form filtering, Schur-complement $G$-PSD pruning, and exact 44×44 Legendre square-determinant testing.
   - **Throughput:** `35k–186k nodes/s` on 8 threads (~6,000×–10,000× faster than the Python baseline).
   - **Positive controls (`validate_ext_v3.py`):** Passed **9/9** `srg(243, 22, 1, 2)` controls (`gamma3`, `gamma4`, `twin243` at `f12/f24/f60`) with the modular-rank rule switched ON at exact mod-3 rank (`90/81/86` → `SAT_VERIFIED` in `0.25–0.40s`), rejected `rank - 1` (`3/3 UNSAT`), `0` mismatches against brute-force $\mathbb{F}_7$ elimination across all `72,031` columns of `r01`, and `0` false kills across all `540` Sunflower centers / `2,964` true petals.
