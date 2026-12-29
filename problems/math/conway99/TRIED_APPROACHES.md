@@ -21,7 +21,7 @@ Summary of every major method tried across December 2026, what worked, what hit 
 - **Exact `1/2/3`-for-`1/2/3` orbit-swap proof (`swap23_g42b.c`):** Exhaustively tested all `12,203,030` moves of Hamming distance `<= 6` in the `g42b` orbit-variable space around each of the first three `SCORE = 4,074` `g42b` graphs (`36.6M` moves in 17s): all three are **strict local optima** in that orbit space.
 - **Exact `Z/22` block-rewiring proof (`block_proof.py`):** Enumerated all `166,375` `Z/22`-invariant rewirings of the last 11 vertices of `z44_3839` (`L1 = 1,298`): `1,298` is the **unique minimum** (next best `1,540`).
 - **CP-SAT exact optimization & LNS (`cplns_l1.py`, `cplns_l1_z22.py`):** Product-linearization lower bounds are too weak on global `g42b` (`lb = 504` vs `4,074` after 11 min) and `Z/44` (`lb = 396` vs `4,103`); `Z/22` LNS with up to 95 free variables took only equal-`L1` plateau steps at `1,298`.
-- **Forcing 15 perfect vertices (exact rows for `0` and `N(0)`):** CP-SAT proved exact minima `SCORE = 5,082` (`g42b`, `g42a`) and `5,880` (`g84`) — too rigid under symmetry.
+- **Forcing 15 perfect vertices (exact rows for `0` and `N(0)`):** CP-SAT proved exact minima `SCORE = 5,082` (`g42b`, `g42a`) and `5,880` (`g84`), which is too rigid under symmetry.
 - **Structural ansatz probes (`code/structure_probe/`):**
   - *11 disjoint `3×3` rook grids (`gridsa.c`):* Reduces to matching permutation matrices; SA reached `CAISc = 3,039`, no easier than free search (`3,061`).
   - *Hoffman-bound 22-coclique (`alpha22.py`, `design_cyclic.py`):* Outside vertices form a `2-(22,4,2)` design with no 3-point block intersections; cyclic designs exist in `<1s`, LP relaxation is fractional-feasible, CP-SAT `UNKNOWN` at 60s.
@@ -40,7 +40,7 @@ Fixing a root triangle `T = {0,1,2}` and its 36 neighbors `N(T)` gives a 39-vert
 - **Why per-layer search hits a conservation wall (`r38_exact.py`, `residual.py`, `hermite.py`):**
   - Proved exact closure ranks for every layer $S$ with $c_0$ components: $\mathrm{rank}_{\mathbb{Q}}(G_L) = 37 - c_0$, $\mathrm{rank}_{\mathbb{Q}}(H_L) = 36$, and $\dim\ker_{\mathbb{F}_7}(Q_L) = 2 + \dim\ker_{\mathbb{F}_7}(3I - S)$.
   - On any rank-36 layer (`20/30` benchmark layers), every outer candidate column automatically lies in $\mathrm{col}_{\mathbb{F}_7}(Q_L)$ (the 3 root dependencies evaluate to $-14 \equiv 0 \pmod 7$). Rank grows only via a quadratic condition (`1/7` per new vertex); at `r = 38`, the first saturated state still leaves `52,709` survivors.
-  - Unconditional `r <= 42` trees remain `10^10.7–10^13.5` nodes per layer across `1.4 × 10^11` layers — ruling out a pure per-layer census without a global obstruction at `r = 38, 40, 42`.
+  - Unconditional `r <= 42` trees remain `10^10.7-10^13.5` nodes per layer across `1.4 × 10^11` layers, ruling out a pure per-layer census without a global obstruction at `r = 38, 40, 42`.
 
 ### 2. Triangle-Code SDPs at `P = 0` (`code/sdp_and_harmonic/triangle_sdp/`)
 Tested the 231-triangle signed graph $Z = 2A_3 + A_2 - A_0$ ($\mathrm{spec}(Z) = (4^{187}, (-17)^{44})$), which at prism count $P = 0$ becomes a strict 3-distance spherical 2-design in $\mathbb{R}^{44}$ ($\cos\theta \in \{0, \pm 1/4\}$):

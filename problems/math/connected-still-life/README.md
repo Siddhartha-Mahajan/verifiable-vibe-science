@@ -36,7 +36,7 @@ giving exact second-order asymptotics $C(n) = \frac{1}{2}n^2 + \frac{5}{8}n + O(
 
 ---
 
-## How Slowly the Search Crawled — and Who Finally Broke Through
+## How Slowly the Search Crawled, and Who Finally Broke Through
 
 Solving $C(n)$ for all $n$ took seven months (May–December 2026) and hundreds of search sprints, crawling a few sizes at a time before finally snapping closed:
 

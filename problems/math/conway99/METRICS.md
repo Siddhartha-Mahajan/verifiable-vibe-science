@@ -28,7 +28,7 @@ Only **14-regular** graphs ($d_i = 0$ for all $i$, i.e. `693` edges) are eligibl
    $$2 L_2^2 = \|A^2 + A - 12 I - 2 J\|_F^2 = \sum_{i=2}^{99} \bigl((\lambda_i - 3)(\lambda_i + 4)\bigr)^2,$$
    where $\lambda_2, \dots, \lambda_{99}$ are the 98 eigenvalues orthogonal to $\mathbf{1}$. Thus $L_2^2 = 0$ if and only if $\mathrm{spec}(A) = \{14^1, 3^{54}, (-4)^{44}\}$, i.e. $A$ is an exact $\mathrm{srg}(99, 14, 1, 2)$.
 
-4. **Primary combined objective — `SCORE` (lower is better, min `0`):**
+4. **Primary combined objective (`SCORE`; lower is better, min `0`):**
    $$\mathrm{SCORE} = B + L_1 + L_2^2.$$
    Per pair, an error of magnitude $|e| = 0, 1, 2, 3, 4$ costs $0, 3, 7, 13, 21$ respectively. Unlike linear combinations with a small $L_2^2$ weight (such as $B + L_1 + 0.1 L_2^2$, where two $|e|=1$ errors cost `4.2` while one $|e|=2$ error costs `3.4`), `SCORE` is strictly convex in $|e|$ and resists error-piling.
 

@@ -6,8 +6,8 @@ Verified bibliography, benchmark links, 2026 preprints, and open research reposi
 
 ## 1. Benchmark & Problem Statement
 
-- **CAISc 2026 Verifiable Problems Track — Conway's 99-Graph:**  
-  Siddhartha Mahajan (curated; reviewed by Dr. Ankan Pal). *Conway's 99-Graph*.  
+- **CAISc 2026 Verifiable Problems Track (Conway's 99-Graph):**  
+  Curated by Siddhartha Mahajan (reviewed by Dr. Ankan Pal). *Conway's 99-Graph*.  
   https://caisc2026.github.io/verifiable-problems/?problem=conways-99-graph  
   Defines the `CAISc` constraint-satisfaction metric (`4,950` total constraints = `99` degrees + `4,851` pairs).
 - **Conway, J. H. (2017):** *Five $1,000 Problems (Update 2017)*. https://oeis.org/A248380/a248380.pdf
@@ -39,7 +39,7 @@ Verified bibliography, benchmark links, 2026 preprints, and open research reposi
 - **Keramatipour, M. (2026):** (`v2`, Apr 2026). https://arxiv.org/abs/2604.23037
 
 ### Withdrawn / Refuted Nonexistence Claims (Noted for Completeness)
-- **Ishihara, K. (2022):** *JSAI SIG-AGI-021-01*, Thm 28 — invalid (eq. 88 overcounts outer common neighbors by 20; independently confirmed by `YesterdaysLemon`, `1337isnot1337`, and `harrisonpedrero` Ch. 09).
+- **Ishihara, K. (2022):** *JSAI SIG-AGI-021-01*, Thm 28: invalid (eq. 88 overcounts outer common neighbors by 20; independently confirmed by `YesterdaysLemon`, `1337isnot1337`, and `harrisonpedrero` Ch. 09).
 - **Natal, M., & Al-saadi, H. (Oct 2026):** `v1` claimed nonexistence via a `<= 55` triangle bound (refuted by `11 × (K_3 □ K_3)` = 66 triangles and `trade202` = 202 triangles); replaced by `v2` (189-edge forced spanning subgraph). https://arxiv.org/abs/2610.16266
 
 ---
@@ -48,17 +48,17 @@ Verified bibliography, benchmark links, 2026 preprints, and open research reposi
 
 These 6 Zenodo/DOI preprints (indexed via OpenAlex as citing `arXiv:2608.11211`) define much of the late-2026 structural barrier literature:
 
-1. **Anton Koval** *(2026-10-10)* — *On the local structure of a hypothetical strongly regular graph with parameters (99,14,1,2)*.  
+1. **Anton Koval** *(2026-10-10)*: *On the local structure of a hypothetical strongly regular graph with parameters (99,14,1,2)*.  
    https://doi.org/10.5281/zenodo.23281435 ([PDF](https://zenodo.org/records/23281436/files/conway99_local.pdf))
-2. **Austin Healy-Gardner** *(2026-12-04)* — *Exact Semidefinite Programming Barriers Through Order $p = 9$ and Exact-Rational Short-Shell Eigenlattice Packings for Conway's 99-Graph*.  
+2. **Austin Healy-Gardner** *(2026-12-04)*: *Exact Semidefinite Programming Barriers Through Order $p = 9$ and Exact-Rational Short-Shell Eigenlattice Packings for Conway's 99-Graph*.  
    https://doi.org/10.5281/zenodo.24763239
-3. **Mathieu Rannou** *(2026-12-05)* — *Triangle Frames and Root-Sparse Lattices for Conway's 99-Graph* (Lean 4 `P <= 1,100` / `N_2 >= 858`).  
+3. **Mathieu Rannou** *(2026-12-05)*: *Triangle Frames and Root-Sparse Lattices for Conway's 99-Graph* (Lean 4 `P <= 1,100` / `N_2 >= 858`).  
    https://doi.org/10.83249/drp3-ga44
-4. **Lluis Eriksson** *(2026-12-08)* — *Terwilliger Subconstituent Splitting, Association Scheme Commutativity, Exact Walk Invariants, and Prime-Order Automorphism Obstructions for Conway's 99-Graph srg(99, 14, 1, 2)*.  
+4. **Lluis Eriksson** *(2026-12-08)*: *Terwilliger Subconstituent Splitting, Association Scheme Commutativity, Exact Walk Invariants, and Prime-Order Automorphism Obstructions for Conway's 99-Graph srg(99, 14, 1, 2)*.  
    https://doi.org/10.5281/zenodo.25660447 ([PDF](https://zenodo.org/records/25660448/files/ARR-2026-5H6Y25BQY093MBNW-v1.pdf))
-5. **Peiwei Wu & Qian Peng** *(2026-12-10)* — *Automorphisms and four-point semidefinite relaxations for Conway's 99-graph*.  
+5. **Peiwei Wu & Qian Peng** *(2026-12-10)*: *Automorphisms and four-point semidefinite relaxations for Conway's 99-graph*.  
    https://doi.org/10.5281/zenodo.25038247 · Repo: https://github.com/zxcipo753/conway99-symmetry-free-exclusions
-6. **Austin Healy-Gardner** *(2026-12-13)* — *Modular 7-Rank Obstructions for Conway's 99-Graph: Rook Grids at Rank 36, Eigenlattice Packings, and Exact Terwilliger Polytopes* (Theorem 4.2 dual floor `32 y_1 + y_2^(0) >= 238` at `r = 42` & Barrier Theorem 4.7).  
+6. **Austin Healy-Gardner** *(2026-12-13)*: *Modular 7-Rank Obstructions for Conway's 99-Graph: Rook Grids at Rank 36, Eigenlattice Packings, and Exact Terwilliger Polytopes* (Theorem 4.2 dual floor `32 y_1 + y_2^(0) >= 238` at `r = 42` & Barrier Theorem 4.7).  
    https://doi.org/10.5281/zenodo.25149753
 
 ---
